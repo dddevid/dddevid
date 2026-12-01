@@ -23,7 +23,6 @@ I'm an Italian-Albanian developer and student, passionate about **cybersecurity*
 - 📱 **Mobile:** Swift & Flutter
 - 🛡️ **Interests:** cybersecurity, network analysis, open source
 - 👯 **Open to:** collaborating on open source projects and security tools
-- 🌐 **Portfolio:** [devid.lol](https://devid.lol)
 
 ---
 
