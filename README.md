@@ -3,10 +3,6 @@
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=520&lines=Student+Developer;Security+%26+Tool+Development;Python+%26+Rust+Enthusiast;Open+Source+Contributor" alt="Typing SVG" />
 
-  <br/>
-
-  [![Portfolio](https://img.shields.io/badge/Portfolio-devid.lol-36BCF7?style=for-the-badge&logo=vercel&logoColor=white)](https://devid.lol)
-
 </div>
 
 ---
@@ -90,7 +86,6 @@ I'm an Italian-Albanian developer and student, passionate about **cybersecurity*
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-devid.lol-36BCF7?style=flat-square&logo=vercel&logoColor=white)](https://devid.lol)
 [![GitHub](https://img.shields.io/badge/GitHub-dddevid-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/dddevid)
 
 </div>
